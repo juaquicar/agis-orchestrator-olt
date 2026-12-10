@@ -341,6 +341,6 @@ Juanma Quijada – juanma.quijada@stratosgs.com
 
 ## Licencia
 
-MIT License – ver [LICENSE](LICENSE).
+Apache License 2.0 – ver [LICENSE](LICENSE) y [NOTICE](NOTICE).
 
 ¡Bienvenido al desarrollo del OLT-Orchestrator! Cualquier duda o contribución es bienvenida. Estamos abiertos a sugerencias y mejoras.

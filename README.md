@@ -313,6 +313,6 @@ Juanma Quijada – juanma.quijada@stratosgs.com
 
 ## Licencia
 
-MIT License – ver [LICENSE](LICENSE).
+Apache License 2.0 – ver [LICENSE](LICENSE) y [NOTICE](NOTICE).
 
 > Para más detalles técnicos, consulta la documentación interna o el repositorio en GitHub.
